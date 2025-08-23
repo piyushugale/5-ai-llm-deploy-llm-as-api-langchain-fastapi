@@ -1,0 +1,36 @@
+{
+    "include": [
+        "api",
+        "chatbot"
+    ],
+    "exclude": [
+        "**/node_modules",
+        "**/__pycache__",
+        "**/venv",
+        "**/.git"
+    ],
+    "ignore": [],
+    "defineConstant": {},
+    "typeCheckingMode": "basic",
+    "useLibraryCodeForTypes": true,
+    "autoImportCompletions": true,
+    "autoSearchPaths": true,
+    "extraPaths": [
+        "./venv/Lib/site-packages"
+    ],
+    "stubPath": "./typings",
+    "venvPath": "./venv",
+    "pythonVersion": "3.10",
+    "pythonPlatform": "Windows",
+    "executionEnvironments": [
+        {
+            "root": ".",
+            "pythonVersion": "3.10",
+            "pythonPlatform": "Windows",
+            "extraPaths": [
+                "./venv/Lib/site-packages"
+            ]
+        }
+    ]
+}
+
