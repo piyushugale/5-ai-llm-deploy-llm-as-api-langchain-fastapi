@@ -1,2 +1,3 @@
-# 5-ai-llm-deploy-llm-as-api-langchain-fastapi
-Deploy LLM as API using Langchain and FastAPI
+OpenAI: llm = ChatOpenAI() - Cloud API, pay per use, requires API key
+Ollama: llm = Ollama(model="llama2") - Local deployment, free to run, requires local setup
+
